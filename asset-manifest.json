@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/arjun_pesaru.github.io/static/css/main.1a631d62.css",
+    "main.js": "/arjun_pesaru.github.io/static/js/main.359d5f8d.js",
+    "index.html": "/arjun_pesaru.github.io/index.html",
+    "main.1a631d62.css.map": "/arjun_pesaru.github.io/static/css/main.1a631d62.css.map",
+    "main.359d5f8d.js.map": "/arjun_pesaru.github.io/static/js/main.359d5f8d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1a631d62.css",
+    "static/js/main.359d5f8d.js"
+  ]
+}
